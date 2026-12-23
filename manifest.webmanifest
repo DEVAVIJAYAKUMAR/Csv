@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Strike Board - Paper Trading Replay",
+  "short_name": "Strike Board",
+  "description": "Replay candle data and practice chart setups with paper trading tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
